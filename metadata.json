@@ -1,0 +1,6 @@
+{
+  "name": "مِرصاد — فحص الروابط وتحليل أمان المواقع",
+  "description": "أداة متقدمة لفحص الروابط والتحقق من أمان المواقع وجلب تفاصيل الشهادات الرقمية والنطاق وترويسات الحماية بدقة فورية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
